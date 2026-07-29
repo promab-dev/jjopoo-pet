@@ -1,0 +1,2715 @@
+{
+  "schemaVersion": "1.0.0",
+  "pet": "jjopoo",
+  "result": "PASS",
+  "checks": [
+    {
+      "name": "totalFrames",
+      "passed": true,
+      "details": {
+        "actual": 146,
+        "expected": 146
+      }
+    },
+    {
+      "name": "frameDimensions",
+      "passed": true,
+      "details": {
+        "expected": [
+          192,
+          208
+        ]
+      }
+    },
+    {
+      "name": "rgbaPng",
+      "passed": true,
+      "details": {
+        "expectedMode": "RGBA"
+      }
+    },
+    {
+      "name": "transparentCorners",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "softSemiTransparentFurEdges",
+      "passed": true,
+      "details": {
+        "minimumPartialAlphaPixels": 1466
+      }
+    },
+    {
+      "name": "standardFootBaselineY200",
+      "passed": true,
+      "details": {
+        "actions": [
+          "idle",
+          "wave",
+          "clicked",
+          "land",
+          "look",
+          "sleep"
+        ],
+        "values": {
+          "idle": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
+          ],
+          "wave": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
+          ],
+          "clicked": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
+          ],
+          "land": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
+          ],
+          "look": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
+          ],
+          "sleep": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
+        }
+      }
+    },
+    {
+      "name": "moveVerticalBobWithin3Pixels",
+      "passed": true,
+      "details": {
+        "values": {
+          "move-left": [
+            200,
+            198,
+            199,
+            200,
+            200,
+            200,
+            198,
+            200,
+            200,
+            200,
+            200,
+            198
+          ],
+          "move-right": [
+            200,
+            198,
+            199,
+            200,
+            200,
+            200,
+            198,
+            200,
+            200,
+            200,
+            200,
+            198
+          ]
+        },
+        "allowedBottomYRange": [
+          197,
+          200
+        ]
+      }
+    },
+    {
+      "name": "stableOutlineForClickedAndSleep",
+      "passed": true,
+      "details": {
+        "perFrame": {
+          "clicked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "sleep": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "name": "idleNaturalBlinkProgression",
+      "passed": true,
+      "details": {
+        "darkEyePixelCounts": [
+          414,
+          414,
+          396,
+          305,
+          169,
+          45,
+          223,
+          366,
+          414,
+          414
+        ]
+      }
+    },
+    {
+      "name": "idleClosedFramesHaveNoResidualBlackPupil",
+      "passed": true,
+      "details": {
+        "checkedFullyClosedFrames": [
+          5
+        ],
+        "nearBlackPixelsInFormerIrisCoresByFrame": {
+          "5": 0
+        },
+        "checkedBoxes": [
+          [
+            68,
+            92,
+            85,
+            106
+          ],
+          [
+            107,
+            92,
+            124,
+            106
+          ]
+        ]
+      }
+    },
+    {
+      "name": "standingSleepClosedEyesMatchCanonicalIdleClosedEyes",
+      "passed": true,
+      "details": {
+        "checkedFrames": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "reference": "idle/05",
+        "eyeBoxes": [
+          [
+            60,
+            80,
+            93,
+            120
+          ],
+          [
+            99,
+            80,
+            133,
+            120
+          ]
+        ],
+        "requirement": "one identical warm-brown arc per eye"
+      }
+    },
+    {
+      "name": "standingSleepHasNoResidualOpenEyePupilOrCatchlight",
+      "passed": true,
+      "details": {
+        "checkedFrames": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "nearBlackPixelsInFormerIrisCoresByFrame": {
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0
+        },
+        "checkedBoxes": [
+          [
+            68,
+            92,
+            85,
+            106
+          ],
+          [
+            107,
+            92,
+            124,
+            106
+          ]
+        ]
+      }
+    },
+    {
+      "name": "idleOpenHoldFramesKeepCanonicalEyes",
+      "passed": true,
+      "details": {
+        "checkedFrames": [
+          0,
+          1,
+          8,
+          9
+        ],
+        "eyeBoxes": [
+          [
+            60,
+            80,
+            93,
+            120
+          ],
+          [
+            99,
+            80,
+            133,
+            120
+          ]
+        ]
+      }
+    },
+    {
+      "name": "idleMotionConfinedToEyesEarsChestTail",
+      "passed": true,
+      "details": {
+        "eyeBoxes": [
+          [
+            60,
+            80,
+            93,
+            120
+          ],
+          [
+            99,
+            80,
+            133,
+            120
+          ]
+        ],
+        "earBoxes": [
+          [
+            28,
+            25,
+            70,
+            84
+          ],
+          [
+            122,
+            25,
+            166,
+            84
+          ]
+        ],
+        "chestBox": [
+          67,
+          132,
+          125,
+          188
+        ],
+        "tailBox": [
+          27,
+          159,
+          73,
+          204
+        ]
+      }
+    },
+    {
+      "name": "idleEarTipTwitchVisible",
+      "passed": true,
+      "details": {
+        "changedEarPixelsByFrame": [
+          0,
+          842,
+          1178,
+          1092,
+          915,
+          664,
+          1676,
+          1308,
+          780,
+          402
+        ],
+        "changedEarPixelsBySide": {
+          "left": [
+            0,
+            842,
+            1178,
+            1092,
+            915,
+            0,
+            536,
+            305,
+            0,
+            0
+          ],
+          "right": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            664,
+            1140,
+            1003,
+            780,
+            402
+          ]
+        }
+      }
+    },
+    {
+      "name": "idleNonEarTailAlphaExactlyFixed",
+      "passed": true,
+      "details": {
+        "allowedEarBoxes": [
+          [
+            28,
+            25,
+            70,
+            84
+          ],
+          [
+            122,
+            25,
+            166,
+            84
+          ]
+        ],
+        "allowedTailBox": [
+          27,
+          159,
+          73,
+          204
+        ]
+      }
+    },
+    {
+      "name": "idleSubjectBoundingBoxStable",
+      "passed": true,
+      "details": {
+        "bboxes": [
+          [
+            31,
+            29,
+            160,
+            201
+          ],
+          [
+            31,
+            29,
+            160,
+            201
+          ],
+          [
+            31,
+            30,
+            160,
+            201
+          ],
+          [
+            31,
+            29,
+            160,
+            201
+          ],
+          [
+            31,
+            29,
+            160,
+            201
+          ],
+          [
+            31,
+            29,
+            160,
+            201
+          ],
+          [
+            31,
+            29,
+            160,
+            201
+          ],
+          [
+            31,
+            29,
+            160,
+            201
+          ],
+          [
+            31,
+            29,
+            160,
+            201
+          ],
+          [
+            31,
+            29,
+            160,
+            201
+          ]
+        ],
+        "widths": [
+          129,
+          129,
+          129,
+          129,
+          129,
+          129,
+          129,
+          129,
+          129,
+          129
+        ],
+        "heights": [
+          172,
+          172,
+          171,
+          172,
+          172,
+          172,
+          172,
+          172,
+          172,
+          172
+        ],
+        "maximumAllowedRangePx": 2
+      }
+    },
+    {
+      "name": "idleEarTwitchNonUniformAndAlternating",
+      "passed": true,
+      "details": {
+        "leftPeakFrame": 2,
+        "rightPeakFrame": 6,
+        "changedEarPixelsByFrame": [
+          0,
+          842,
+          1178,
+          1092,
+          915,
+          664,
+          1676,
+          1308,
+          780,
+          402
+        ]
+      }
+    },
+    {
+      "name": "idleTailWagNonUniformAndRooted",
+      "passed": true,
+      "details": {
+        "tailBox": [
+          27,
+          159,
+          73,
+          204
+        ],
+        "changedTailPixelsByFrame": [
+          0,
+          0,
+          476,
+          541,
+          561,
+          449,
+          520,
+          486,
+          437,
+          0
+        ],
+        "expectedPeakFrame": 4,
+        "rootFollowFraction": 0.2
+      }
+    },
+    {
+      "name": "idleHasNoAdjacentDuplicateFrames",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "moveStartsExactlyFromIdle",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "moveIdleTurnTransitionContinuity",
+      "passed": true,
+      "details": {
+        "metricsByAction": {
+          "move-left": {
+            "muzzleCenterXByFrame": [
+              94.715,
+              92.263,
+              89.601,
+              87.628,
+              85.509,
+              85.022,
+              85.225,
+              84.428,
+              84.642,
+              87.783,
+              90.453,
+              93.323
+            ],
+            "effectiveHeightByFrame": [
+              166,
+              167,
+              169,
+              172,
+              172,
+              172,
+              172,
+              172,
+              172,
+              173,
+              172,
+              169
+            ],
+            "footBottomYByFrame": [
+              200,
+              198,
+              199,
+              200,
+              200,
+              200,
+              198,
+              200,
+              200,
+              200,
+              200,
+              198
+            ],
+            "cyclicAdjacentMuzzleJumpPixels": [
+              2.452,
+              2.662,
+              1.973,
+              2.119,
+              0.487,
+              0.203,
+              0.797,
+              0.214,
+              3.141,
+              2.67,
+              2.87,
+              1.392
+            ],
+            "cyclicAdjacentHeightJumpPixels": [
+              1,
+              2,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              3,
+              3
+            ],
+            "cyclicAdjacentFootBottomJumpPixels": [
+              2,
+              1,
+              1,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              2
+            ],
+            "nearIdleMuzzleOffsetsPixels": [
+              2.452,
+              1.392
+            ],
+            "nearIdleHeightGapsPixels": [
+              1,
+              3
+            ],
+            "nearIdleFootBottomGapsPixels": [
+              2,
+              2
+            ]
+          },
+          "move-right": {
+            "muzzleCenterXByFrame": [
+              94.715,
+              97.062,
+              99.512,
+              103.178,
+              106.095,
+              105.854,
+              105.754,
+              106.402,
+              106.531,
+              102.878,
+              99.002,
+              96.319
+            ],
+            "effectiveHeightByFrame": [
+              166,
+              167,
+              169,
+              172,
+              172,
+              172,
+              172,
+              172,
+              172,
+              173,
+              172,
+              169
+            ],
+            "footBottomYByFrame": [
+              200,
+              198,
+              199,
+              200,
+              200,
+              200,
+              198,
+              200,
+              200,
+              200,
+              200,
+              198
+            ],
+            "cyclicAdjacentMuzzleJumpPixels": [
+              2.347,
+              2.45,
+              3.666,
+              2.917,
+              0.241,
+              0.1,
+              0.648,
+              0.129,
+              3.653,
+              3.876,
+              2.683,
+              1.604
+            ],
+            "cyclicAdjacentHeightJumpPixels": [
+              1,
+              2,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              3,
+              3
+            ],
+            "cyclicAdjacentFootBottomJumpPixels": [
+              2,
+              1,
+              1,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              2
+            ],
+            "nearIdleMuzzleOffsetsPixels": [
+              2.347,
+              1.604
+            ],
+            "nearIdleHeightGapsPixels": [
+              1,
+              3
+            ],
+            "nearIdleFootBottomGapsPixels": [
+              2,
+              2
+            ]
+          }
+        },
+        "maximumAdjacentMuzzleJumpPixels": 4.0,
+        "maximumAdjacentHeightJumpPixels": 3,
+        "maximumAdjacentFootBottomJumpPixels": 2
+      }
+    },
+    {
+      "name": "moveAllTwelveNumberedFramesAreUnique",
+      "passed": true,
+      "details": {
+        "uniqueFrameCountByAction": {
+          "move-left": 12,
+          "move-right": 12
+        },
+        "expectedUniqueFramesPerAction": 12,
+        "exitTransitionFrames": [
+          9,
+          10,
+          11
+        ],
+        "entryExitFrameReuseAllowed": false
+      }
+    },
+    {
+      "name": "moveNearIdleReturnFrameActuallyNearIdle",
+      "passed": true,
+      "details": {
+        "nearIdleFrames": [
+          1,
+          11
+        ],
+        "maximumMuzzleOffsetFromIdlePixels": 4.0,
+        "maximumHeightGapFromIdlePixels": 3,
+        "maximumFootBottomGapFromIdlePixels": 2
+      }
+    },
+    {
+      "name": "moveHeadHeightScaleStable",
+      "passed": true,
+      "details": {
+        "headSizesByAction": {
+          "move-left": [
+            [
+              129,
+              103
+            ],
+            [
+              128,
+              106
+            ],
+            [
+              124,
+              107
+            ],
+            [
+              122,
+              103
+            ],
+            [
+              115,
+              104
+            ],
+            [
+              115,
+              105
+            ],
+            [
+              113,
+              105
+            ],
+            [
+              115,
+              104
+            ],
+            [
+              114,
+              104
+            ],
+            [
+              120,
+              107
+            ],
+            [
+              123,
+              106
+            ],
+            [
+              126,
+              105
+            ]
+          ],
+          "move-right": [
+            [
+              129,
+              103
+            ],
+            [
+              127,
+              106
+            ],
+            [
+              125,
+              107
+            ],
+            [
+              121,
+              103
+            ],
+            [
+              113,
+              103
+            ],
+            [
+              113,
+              104
+            ],
+            [
+              111,
+              105
+            ],
+            [
+              113,
+              105
+            ],
+            [
+              112,
+              105
+            ],
+            [
+              120,
+              107
+            ],
+            [
+              123,
+              106
+            ],
+            [
+              127,
+              104
+            ]
+          ]
+        },
+        "maximumAllowedHeightRangePx": 4,
+        "note": "includes the intentional two-pixel whole-character foot-settle translation"
+      }
+    },
+    {
+      "name": "moveHeadPerspectiveWidthPreserved",
+      "passed": true,
+      "details": {
+        "headSizesByAction": {
+          "move-left": [
+            [
+              129,
+              103
+            ],
+            [
+              128,
+              106
+            ],
+            [
+              124,
+              107
+            ],
+            [
+              122,
+              103
+            ],
+            [
+              115,
+              104
+            ],
+            [
+              115,
+              105
+            ],
+            [
+              113,
+              105
+            ],
+            [
+              115,
+              104
+            ],
+            [
+              114,
+              104
+            ],
+            [
+              120,
+              107
+            ],
+            [
+              123,
+              106
+            ],
+            [
+              126,
+              105
+            ]
+          ],
+          "move-right": [
+            [
+              129,
+              103
+            ],
+            [
+              127,
+              106
+            ],
+            [
+              125,
+              107
+            ],
+            [
+              121,
+              103
+            ],
+            [
+              113,
+              103
+            ],
+            [
+              113,
+              104
+            ],
+            [
+              111,
+              105
+            ],
+            [
+              113,
+              105
+            ],
+            [
+              112,
+              105
+            ],
+            [
+              120,
+              107
+            ],
+            [
+              123,
+              106
+            ],
+            [
+              127,
+              104
+            ]
+          ]
+        },
+        "minimumTurnNarrowingPx": 8,
+        "minimumHeadWidthPx": 108
+      }
+    },
+    {
+      "name": "moveHeadFollowsBodyDirection",
+      "passed": true,
+      "details": {
+        "headCenterXByAction": {
+          "move-left": [
+            94.715,
+            92.263,
+            89.601,
+            87.628,
+            85.509,
+            85.022,
+            85.225,
+            84.428,
+            84.642,
+            87.783,
+            90.453,
+            93.323
+          ],
+          "move-right": [
+            94.715,
+            97.062,
+            99.512,
+            103.178,
+            106.095,
+            105.854,
+            105.754,
+            106.402,
+            106.531,
+            102.878,
+            99.002,
+            96.319
+          ]
+        }
+      }
+    },
+    {
+      "name": "moveThreeQuarterTurnVisible",
+      "passed": true,
+      "details": {
+        "muzzleCenterTravelPixels": {
+          "move-left": 10.287,
+          "move-right": 11.816
+        },
+        "minimumRequiredPixels": 7.0
+      }
+    },
+    {
+      "name": "moveGaitAngleLocked",
+      "passed": true,
+      "details": {
+        "gaitRange": [
+          4,
+          8
+        ],
+        "muzzleOffsetFromIdleByAction": {
+          "move-left": [
+            -9.206,
+            -9.693,
+            -9.49,
+            -10.287,
+            -10.073
+          ],
+          "move-right": [
+            11.38,
+            11.139,
+            11.039,
+            11.687,
+            11.816
+          ]
+        },
+        "offsetRangePixelsByAction": {
+          "move-left": 1.081,
+          "move-right": 0.777
+        },
+        "requiredLeftOffsetPixels": [
+          -12,
+          -9
+        ],
+        "requiredRightOffsetPixels": [
+          9,
+          12
+        ],
+        "maximumAllowedRangePixels": 2
+      }
+    },
+    {
+      "name": "moveGaitTorsoWidthStable",
+      "passed": true,
+      "details": {
+        "gaitRange": [
+          4,
+          8
+        ],
+        "torsoBand": [
+          55,
+          130,
+          136,
+          155
+        ],
+        "widthsByAction": {
+          "move-left": [
+            81,
+            81,
+            81,
+            81,
+            81
+          ],
+          "move-right": [
+            81,
+            81,
+            81,
+            81,
+            81
+          ]
+        },
+        "widthRangePixelsByAction": {
+          "move-left": 0,
+          "move-right": 0
+        },
+        "maximumAllowedRangePixels": 4
+      }
+    },
+    {
+      "name": "moveGaitBellyPatchStableWithin5Percent",
+      "passed": true,
+      "details": {
+        "gaitRange": [
+          4,
+          8
+        ],
+        "metricsByAction": {
+          "move-left": [
+            {
+              "area": 997,
+              "width": 45,
+              "height": 31,
+              "centerX": 87.0,
+              "centerY": 144.0
+            },
+            {
+              "area": 995,
+              "width": 44,
+              "height": 30,
+              "centerX": 86.5,
+              "centerY": 143.5
+            },
+            {
+              "area": 1005,
+              "width": 44,
+              "height": 30,
+              "centerX": 86.5,
+              "centerY": 142.5
+            },
+            {
+              "area": 992,
+              "width": 44,
+              "height": 30,
+              "centerX": 85.5,
+              "centerY": 143.5
+            },
+            {
+              "area": 992,
+              "width": 44,
+              "height": 30,
+              "centerX": 85.5,
+              "centerY": 144.5
+            }
+          ],
+          "move-right": [
+            {
+              "area": 1086,
+              "width": 45,
+              "height": 31,
+              "centerX": 101.0,
+              "centerY": 144.0
+            },
+            {
+              "area": 1089,
+              "width": 46,
+              "height": 32,
+              "centerX": 101.5,
+              "centerY": 143.5
+            },
+            {
+              "area": 1094,
+              "width": 45,
+              "height": 32,
+              "centerX": 102.0,
+              "centerY": 142.5
+            },
+            {
+              "area": 1083,
+              "width": 45,
+              "height": 32,
+              "centerX": 102.0,
+              "centerY": 143.5
+            },
+            {
+              "area": 1083,
+              "width": 45,
+              "height": 32,
+              "centerX": 103.0,
+              "centerY": 143.5
+            }
+          ]
+        },
+        "relativeRangeByAction": {
+          "move-left": {
+            "area": 0.0131,
+            "width": 0.0227,
+            "height": 0.0333
+          },
+          "move-right": {
+            "area": 0.0102,
+            "width": 0.0222,
+            "height": 0.0323
+          }
+        },
+        "maximumAllowedRelativeRange": 0.05,
+        "lockedProperties": [
+          "area",
+          "width",
+          "height"
+        ]
+      }
+    },
+    {
+      "name": "moveGaitHeadNeckTorsoFollowThrough",
+      "passed": true,
+      "details": {
+        "gaitRange": [
+          4,
+          8
+        ],
+        "metricsByAction": {
+          "move-left": {
+            "headCenterX": [
+              96.0,
+              96.0,
+              95.0,
+              94.0,
+              93.5
+            ],
+            "headCenterY": [
+              79.5,
+              79.0,
+              79.0,
+              79.5,
+              79.5
+            ],
+            "bellyCenterX": [
+              87.0,
+              86.5,
+              86.5,
+              85.5,
+              85.5
+            ],
+            "bellyCenterY": [
+              144.0,
+              143.5,
+              142.5,
+              143.5,
+              144.5
+            ],
+            "headHorizontalTravelPixels": 2.5,
+            "headVerticalTravelPixels": 0.5,
+            "bellyHorizontalTravelPixels": 1.5,
+            "bellyVerticalTravelPixels": 2.0
+          },
+          "move-right": {
+            "headCenterX": [
+              94.0,
+              94.0,
+              95.0,
+              96.0,
+              96.5
+            ],
+            "headCenterY": [
+              80.0,
+              79.5,
+              79.0,
+              79.0,
+              79.0
+            ],
+            "bellyCenterX": [
+              101.0,
+              101.5,
+              102.0,
+              102.0,
+              103.0
+            ],
+            "bellyCenterY": [
+              144.0,
+              143.5,
+              142.5,
+              143.5,
+              143.5
+            ],
+            "headHorizontalTravelPixels": 2.5,
+            "headVerticalTravelPixels": 1.0,
+            "bellyHorizontalTravelPixels": 2.0,
+            "bellyVerticalTravelPixels": 1.5
+          }
+        },
+        "motion": "whole assembled character pivots at ground contact; no independent head pin or scaling"
+      }
+    },
+    {
+      "name": "moveGaitHasFiveDistinctLegPoses",
+      "passed": true,
+      "details": {
+        "gaitRange": [
+          4,
+          8
+        ],
+        "lowerBodyPairwiseChangedAlphaPixels": {
+          "move-left": [
+            704,
+            1269,
+            658,
+            735,
+            988,
+            611,
+            448,
+            1171,
+            1003,
+            593
+          ],
+          "move-right": [
+            766,
+            1377,
+            761,
+            749,
+            1053,
+            713,
+            505,
+            1254,
+            1127,
+            589
+          ]
+        },
+        "minimumRequiredChangedPixelsPerPair": 35
+      }
+    },
+    {
+      "name": "moveHasNoVisibleGreenChromaResidue",
+      "passed": true,
+      "details": {
+        "greenDominantPixelsWithAlphaAbove16ByFrame": {
+          "move-left": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "move-right": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "name": "moveFullCharacterRemainsConnected",
+      "passed": true,
+      "details": {
+        "alphaConnectedComponentsByAction": {
+          "move-left": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "move-right": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "name": "waveAdjacentFrameContinuity",
+      "passed": true,
+      "details": {
+        "stepMAE": [
+          1.0154,
+          1.8392,
+          0.4068,
+          0.4973,
+          1.4945,
+          0.9924,
+          1.1377,
+          0.4973,
+          0.4068,
+          1.8392,
+          1.0154
+        ],
+        "medianMAE": 1.0154,
+        "maximumMAE": 1.8392,
+        "legacySixFrameStepMAE": [
+          2.4678,
+          1.6562,
+          0.9924,
+          1.2143,
+          2.4678
+        ],
+        "legacyMaximumMAE": 2.4678,
+        "maximumJumpReductionFraction": 0.2547,
+        "minimumRequiredReductionFraction": 0.2,
+        "maximumAllowedStepMAE": 1.9
+      }
+    },
+    {
+      "name": "waveStartsAndEndsAtIdle",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "waveArmRemainsAttached",
+      "passed": true,
+      "details": {
+        "alphaConnectedComponentsByFrame": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "waveHasExactlyOneArmOnWavingSide",
+      "passed": true,
+      "details": {
+        "forbiddenDuplicateRestingArmBox": [
+          138,
+          158,
+          162,
+          184
+        ],
+        "checkedActiveFrames": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "alphaPixelsByActiveWaveFrame": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": 0
+      }
+    },
+    {
+      "name": "waveChangesConfinedToArmRegion",
+      "passed": true,
+      "details": {
+        "allowedArmBox": [
+          124,
+          102,
+          174,
+          184
+        ],
+        "outsideArmMAEByFrame": [
+          0.0,
+          0.01215,
+          0.01707,
+          0.00883,
+          0.01707,
+          0.00883,
+          0.00883,
+          0.01707,
+          0.00883,
+          0.01707,
+          0.01215,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "lookChangesConfinedToHeadAndTail",
+      "passed": true,
+      "details": {
+        "fixedBodyRows": [
+          151,
+          208
+        ],
+        "allowedTailBox": [
+          27,
+          159,
+          73,
+          204
+        ]
+      }
+    },
+    {
+      "name": "lookHoverEarPhasesVisible",
+      "passed": true,
+      "details": {
+        "layout": "8 directions x 4 ear phases",
+        "directionScores": {
+          "0": {
+            "firstBackwardFlickMAE": 2.3193,
+            "recoveryMAE": 0.9393,
+            "secondBackwardFlickMAE": 2.0385,
+            "earRootRegionMAE": 4.9113,
+            "faceCorePixelFixed": true
+          },
+          "1": {
+            "firstBackwardFlickMAE": 2.2917,
+            "recoveryMAE": 0.97,
+            "secondBackwardFlickMAE": 1.9889,
+            "earRootRegionMAE": 4.5033,
+            "faceCorePixelFixed": true
+          },
+          "2": {
+            "firstBackwardFlickMAE": 2.265,
+            "recoveryMAE": 0.9835,
+            "secondBackwardFlickMAE": 1.9742,
+            "earRootRegionMAE": 4.7071,
+            "faceCorePixelFixed": true
+          },
+          "3": {
+            "firstBackwardFlickMAE": 2.2397,
+            "recoveryMAE": 0.9645,
+            "secondBackwardFlickMAE": 1.9675,
+            "earRootRegionMAE": 4.1528,
+            "faceCorePixelFixed": true
+          },
+          "4": {
+            "firstBackwardFlickMAE": 2.2493,
+            "recoveryMAE": 0.9987,
+            "secondBackwardFlickMAE": 1.9695,
+            "earRootRegionMAE": 4.8682,
+            "faceCorePixelFixed": true
+          },
+          "5": {
+            "firstBackwardFlickMAE": 2.2758,
+            "recoveryMAE": 0.9368,
+            "secondBackwardFlickMAE": 1.9662,
+            "earRootRegionMAE": 4.8016,
+            "faceCorePixelFixed": true
+          },
+          "6": {
+            "firstBackwardFlickMAE": 2.265,
+            "recoveryMAE": 0.9835,
+            "secondBackwardFlickMAE": 1.9742,
+            "earRootRegionMAE": 5.3131,
+            "faceCorePixelFixed": true
+          },
+          "7": {
+            "firstBackwardFlickMAE": 2.2931,
+            "recoveryMAE": 0.9653,
+            "secondBackwardFlickMAE": 1.9681,
+            "earRootRegionMAE": 4.7993,
+            "faceCorePixelFixed": true
+          }
+        }
+      }
+    },
+    {
+      "name": "lookEarRootsParticipate",
+      "passed": true,
+      "details": {
+        "directionScores": {
+          "0": {
+            "firstBackwardFlickMAE": 2.3193,
+            "recoveryMAE": 0.9393,
+            "secondBackwardFlickMAE": 2.0385,
+            "earRootRegionMAE": 4.9113,
+            "faceCorePixelFixed": true
+          },
+          "1": {
+            "firstBackwardFlickMAE": 2.2917,
+            "recoveryMAE": 0.97,
+            "secondBackwardFlickMAE": 1.9889,
+            "earRootRegionMAE": 4.5033,
+            "faceCorePixelFixed": true
+          },
+          "2": {
+            "firstBackwardFlickMAE": 2.265,
+            "recoveryMAE": 0.9835,
+            "secondBackwardFlickMAE": 1.9742,
+            "earRootRegionMAE": 4.7071,
+            "faceCorePixelFixed": true
+          },
+          "3": {
+            "firstBackwardFlickMAE": 2.2397,
+            "recoveryMAE": 0.9645,
+            "secondBackwardFlickMAE": 1.9675,
+            "earRootRegionMAE": 4.1528,
+            "faceCorePixelFixed": true
+          },
+          "4": {
+            "firstBackwardFlickMAE": 2.2493,
+            "recoveryMAE": 0.9987,
+            "secondBackwardFlickMAE": 1.9695,
+            "earRootRegionMAE": 4.8682,
+            "faceCorePixelFixed": true
+          },
+          "5": {
+            "firstBackwardFlickMAE": 2.2758,
+            "recoveryMAE": 0.9368,
+            "secondBackwardFlickMAE": 1.9662,
+            "earRootRegionMAE": 4.8016,
+            "faceCorePixelFixed": true
+          },
+          "6": {
+            "firstBackwardFlickMAE": 2.265,
+            "recoveryMAE": 0.9835,
+            "secondBackwardFlickMAE": 1.9742,
+            "earRootRegionMAE": 5.3131,
+            "faceCorePixelFixed": true
+          },
+          "7": {
+            "firstBackwardFlickMAE": 2.2931,
+            "recoveryMAE": 0.9653,
+            "secondBackwardFlickMAE": 1.9681,
+            "earRootRegionMAE": 4.7993,
+            "faceCorePixelFixed": true
+          }
+        }
+      }
+    },
+    {
+      "name": "lookFaceCoreFixedAcrossEarFlick",
+      "passed": true,
+      "details": {
+        "fixedBox": [
+          76,
+          88,
+          117,
+          143
+        ]
+      }
+    },
+    {
+      "name": "dragEarAnchorFixed",
+      "passed": true,
+      "details": {
+        "anchor": [
+          112,
+          8
+        ],
+        "alphaValues": [
+          197,
+          200,
+          200,
+          197,
+          195,
+          195
+        ]
+      }
+    },
+    {
+      "name": "airborneLoopsUseDistinctFrames",
+      "passed": true,
+      "details": {
+        "uniqueFrameCountByAction": {
+          "toss-up": 4,
+          "fall": 8
+        },
+        "expected": {
+          "toss-up": 4,
+          "fall": 8
+        }
+      }
+    },
+    {
+      "name": "upwardAndDownwardPosesAreVisuallyDistinct",
+      "passed": true,
+      "details": {
+        "firstFrameMAE": 19.4122,
+        "minimumRequiredMAE": 8.0
+      }
+    },
+    {
+      "name": "hardLandingHasSixUniqueImpactAndDizzyFrames",
+      "passed": true,
+      "details": {
+        "uniqueFrameCount": 6,
+        "expected": 6,
+        "spiralEyeFrames": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "name": "hardLandingSpiralEyesReplaceOpenEyeCatchlights",
+      "passed": true,
+      "details": {
+        "nearBlackEyePixelsByDizzyFrame": [
+          172,
+          168
+        ],
+        "canonicalOpenEyeNearBlackPixels": 385,
+        "maximumAllowedFractionOfOpenEye": 0.6,
+        "eyeBoxes": [
+          [
+            61,
+            82,
+            92,
+            116
+          ],
+          [
+            100,
+            82,
+            131,
+            116
+          ]
+        ]
+      }
+    },
+    {
+      "name": "directionalWallBumpsHaveTwoUniqueFramesEach",
+      "passed": true,
+      "details": {
+        "uniqueFrameCountByAction": {
+          "wall-bump-left": 2,
+          "wall-bump-right": 2
+        },
+        "expectedPerDirection": 2
+      }
+    },
+    {
+      "name": "ordinaryLoopSeams",
+      "passed": true,
+      "details": {
+        "idle": {
+          "adjacentMedianMAE": 0.7452,
+          "seamMAE": 0.0119,
+          "passed": true
+        },
+        "move-left": {
+          "adjacentMedianMAE": 9.9447,
+          "seamMAE": 12.2237,
+          "passed": true
+        },
+        "move-right": {
+          "adjacentMedianMAE": 9.8053,
+          "seamMAE": 12.0433,
+          "passed": true
+        },
+        "drag-ear": {
+          "adjacentMedianMAE": 13.2892,
+          "seamMAE": 13.2892,
+          "passed": true
+        },
+        "toss-up": {
+          "adjacentMedianMAE": 5.2918,
+          "seamMAE": 2.362,
+          "passed": true
+        },
+        "fall": {
+          "adjacentMedianMAE": 5.238,
+          "seamMAE": 1.2866,
+          "passed": true
+        }
+      }
+    },
+    {
+      "name": "sleepLoop7To4",
+      "passed": true,
+      "details": {
+        "seamMAE": 0.0902,
+        "adjacentMAE": [
+          0.0929,
+          0.0929,
+          0.0902
+        ]
+      }
+    },
+    {
+      "name": "sleepLyingLoop19To16",
+      "passed": true,
+      "details": {
+        "seamMAE": 0.7252,
+        "adjacentMAE": [
+          0.6965,
+          0.7466,
+          0.8323
+        ]
+      }
+    },
+    {
+      "name": "sleepLyingEarTwitchVisible",
+      "passed": true,
+      "details": {
+        "earBoxes": {
+          "foreground": [
+            4,
+            55,
+            58,
+            114
+          ],
+          "upper": [
+            94,
+            35,
+            144,
+            98
+          ]
+        },
+        "earRegionMAEByLoopFrame": {
+          "foreground": [
+            0.0,
+            1.1831,
+            1.8267,
+            2.3974
+          ],
+          "upper": [
+            0.0,
+            1.2621,
+            2.0183,
+            0.4016
+          ]
+        },
+        "maximumTipTravelPixels": 3.25
+      }
+    },
+    {
+      "name": "sleepLyingEarRootsFollow",
+      "passed": true,
+      "details": {
+        "earRootBoxes": {
+          "foreground": [
+            35,
+            89,
+            58,
+            113
+          ],
+          "upper": [
+            113,
+            72,
+            143,
+            100
+          ]
+        },
+        "earRootMAEByLoopFrame": {
+          "foreground": [
+            0.0,
+            3.8329,
+            7.3714,
+            8.8673
+          ],
+          "upper": [
+            0.0,
+            5.1036,
+            7.8104,
+            1.7976
+          ]
+        },
+        "rootFollowFraction": 0.68
+      }
+    },
+    {
+      "name": "sleepLyingEarTwitchDoesNotDistortFace",
+      "passed": true,
+      "details": {
+        "faceCoreBox": [
+          58,
+          91,
+          110,
+          128
+        ],
+        "faceCoreMAEByLoopFrame": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "maximumAllowedMAE": 0.35
+      }
+    },
+    {
+      "name": "sleepLyingEarTwitchTimingNonUniform",
+      "passed": true,
+      "details": {
+        "loopDurationsMs": [
+          1180,
+          95,
+          145,
+          720
+        ],
+        "phase": [
+          "quiet hold",
+          "quick fold",
+          "delayed response",
+          "soft settle"
+        ]
+      }
+    },
+    {
+      "name": "sleepLyingStartsFromIdle",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "sleepLyingEntryContinuity",
+      "passed": true,
+      "details": {
+        "stepMAE": [
+          1.5024,
+          0.911,
+          25.0475,
+          10.6761,
+          47.8052,
+          25.3817,
+          6.566,
+          17.8903,
+          13.346,
+          37.4053,
+          7.3202,
+          17.357,
+          5.9645,
+          5.4687,
+          0.7337
+        ],
+        "medianMAE": 10.6761,
+        "maximumMAE": 47.8052,
+        "maximumAllowedMAE": 50.0
+      }
+    },
+    {
+      "name": "atlasSizes",
+      "passed": true,
+      "details": {
+        "idle": {
+          "actual": [
+            1920,
+            208
+          ],
+          "expected": [
+            1920,
+            208
+          ]
+        },
+        "move-left": {
+          "actual": [
+            2304,
+            208
+          ],
+          "expected": [
+            2304,
+            208
+          ]
+        },
+        "move-right": {
+          "actual": [
+            2304,
+            208
+          ],
+          "expected": [
+            2304,
+            208
+          ]
+        },
+        "wave": {
+          "actual": [
+            2304,
+            208
+          ],
+          "expected": [
+            2304,
+            208
+          ]
+        },
+        "clicked": {
+          "actual": [
+            1152,
+            208
+          ],
+          "expected": [
+            1152,
+            208
+          ]
+        },
+        "drag-ear": {
+          "actual": [
+            1152,
+            208
+          ],
+          "expected": [
+            1152,
+            208
+          ]
+        },
+        "toss-up": {
+          "actual": [
+            768,
+            208
+          ],
+          "expected": [
+            768,
+            208
+          ]
+        },
+        "fall": {
+          "actual": [
+            1536,
+            208
+          ],
+          "expected": [
+            1536,
+            208
+          ]
+        },
+        "land": {
+          "actual": [
+            1152,
+            208
+          ],
+          "expected": [
+            1152,
+            208
+          ]
+        },
+        "hard-land": {
+          "actual": [
+            1152,
+            208
+          ],
+          "expected": [
+            1152,
+            208
+          ]
+        },
+        "wall-bump-left": {
+          "actual": [
+            384,
+            208
+          ],
+          "expected": [
+            384,
+            208
+          ]
+        },
+        "wall-bump-right": {
+          "actual": [
+            384,
+            208
+          ],
+          "expected": [
+            384,
+            208
+          ]
+        },
+        "look": {
+          "actual": [
+            6144,
+            208
+          ],
+          "expected": [
+            6144,
+            208
+          ]
+        },
+        "sleep": {
+          "actual": [
+            1536,
+            208
+          ],
+          "expected": [
+            1536,
+            208
+          ]
+        },
+        "sleep-lying": {
+          "actual": [
+            3840,
+            208
+          ],
+          "expected": [
+            3840,
+            208
+          ]
+        }
+      }
+    },
+    {
+      "name": "atlasFrameRects",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "paletteIdentityStability",
+      "passed": true,
+      "details": {
+        "maximumRGBMeanDistance": 14.163,
+        "perFrame": {
+          "idle/00": 0.0,
+          "idle/01": 0.017,
+          "idle/02": 0.309,
+          "idle/03": 2.058,
+          "idle/04": 4.572,
+          "idle/05": 6.212,
+          "idle/06": 3.574,
+          "idle/07": 1.023,
+          "idle/08": 0.028,
+          "idle/09": 0.002,
+          "move-left/00": 0.0,
+          "move-left/01": 0.486,
+          "move-left/02": 1.17,
+          "move-left/03": 1.521,
+          "move-left/04": 0.998,
+          "move-left/05": 1.312,
+          "move-left/06": 1.388,
+          "move-left/07": 1.107,
+          "move-left/08": 0.985,
+          "move-left/09": 1.891,
+          "move-left/10": 0.935,
+          "move-left/11": 1.086,
+          "move-right/00": 0.0,
+          "move-right/01": 0.196,
+          "move-right/02": 0.548,
+          "move-right/03": 2.277,
+          "move-right/04": 1.413,
+          "move-right/05": 1.147,
+          "move-right/06": 1.397,
+          "move-right/07": 1.873,
+          "move-right/08": 1.197,
+          "move-right/09": 1.676,
+          "move-right/10": 1.048,
+          "move-right/11": 1.122,
+          "wave/00": 0.0,
+          "wave/01": 0.488,
+          "wave/02": 1.375,
+          "wave/03": 1.33,
+          "wave/04": 0.943,
+          "wave/05": 0.536,
+          "wave/06": 0.813,
+          "wave/07": 0.943,
+          "wave/08": 1.33,
+          "wave/09": 1.375,
+          "wave/10": 0.488,
+          "wave/11": 0.0,
+          "clicked/00": 0.0,
+          "clicked/01": 4.301,
+          "clicked/02": 4.083,
+          "clicked/03": 4.083,
+          "clicked/04": 4.08,
+          "clicked/05": 0.0,
+          "drag-ear/00": 0.037,
+          "drag-ear/01": 0.806,
+          "drag-ear/02": 0.806,
+          "drag-ear/03": 0.037,
+          "drag-ear/04": 0.864,
+          "drag-ear/05": 0.864,
+          "toss-up/00": 2.23,
+          "toss-up/01": 2.346,
+          "toss-up/02": 2.249,
+          "toss-up/03": 2.438,
+          "fall/00": 1.552,
+          "fall/01": 1.569,
+          "fall/02": 1.474,
+          "fall/03": 1.622,
+          "fall/04": 1.551,
+          "fall/05": 1.6,
+          "fall/06": 1.506,
+          "fall/07": 1.618,
+          "land/00": 0.0,
+          "land/01": 1.87,
+          "land/02": 3.099,
+          "land/03": 1.87,
+          "land/04": 0.617,
+          "land/05": 0.0,
+          "hard-land/00": 7.437,
+          "hard-land/01": 7.421,
+          "hard-land/02": 7.306,
+          "hard-land/03": 1.235,
+          "hard-land/04": 2.875,
+          "hard-land/05": 2.867,
+          "wall-bump-left/00": 4.262,
+          "wall-bump-left/01": 4.325,
+          "wall-bump-right/00": 1.415,
+          "wall-bump-right/01": 1.269,
+          "look/00": 0.699,
+          "look/01": 1.299,
+          "look/02": 0.577,
+          "look/03": 1.131,
+          "look/04": 0.548,
+          "look/05": 1.066,
+          "look/06": 0.506,
+          "look/07": 0.975,
+          "look/08": 0.159,
+          "look/09": 0.554,
+          "look/10": 0.364,
+          "look/11": 0.431,
+          "look/12": 0.555,
+          "look/13": 1.021,
+          "look/14": 0.481,
+          "look/15": 0.926,
+          "look/16": 0.678,
+          "look/17": 1.209,
+          "look/18": 0.55,
+          "look/19": 1.141,
+          "look/20": 0.847,
+          "look/21": 1.338,
+          "look/22": 0.728,
+          "look/23": 1.272,
+          "look/24": 0.284,
+          "look/25": 0.97,
+          "look/26": 0.14,
+          "look/27": 0.847,
+          "look/28": 0.791,
+          "look/29": 1.35,
+          "look/30": 0.658,
+          "look/31": 1.219,
+          "sleep/00": 0.101,
+          "sleep/01": 2.228,
+          "sleep/02": 4.172,
+          "sleep/03": 6.33,
+          "sleep/04": 6.33,
+          "sleep/05": 6.221,
+          "sleep/06": 6.33,
+          "sleep/07": 6.37,
+          "sleep-lying/00": 0.0,
+          "sleep-lying/01": 2.228,
+          "sleep-lying/02": 4.172,
+          "sleep-lying/03": 6.569,
+          "sleep-lying/04": 7.679,
+          "sleep-lying/05": 14.163,
+          "sleep-lying/06": 11.483,
+          "sleep-lying/07": 11.453,
+          "sleep-lying/08": 7.93,
+          "sleep-lying/09": 8.378,
+          "sleep-lying/10": 9.492,
+          "sleep-lying/11": 9.799,
+          "sleep-lying/12": 8.565,
+          "sleep-lying/13": 8.565,
+          "sleep-lying/14": 8.745,
+          "sleep-lying/15": 8.358,
+          "sleep-lying/16": 8.567,
+          "sleep-lying/17": 8.464,
+          "sleep-lying/18": 8.561,
+          "sleep-lying/19": 8.76
+        }
+      }
+    },
+    {
+      "name": "limbAttachmentVisualReview",
+      "passed": true,
+      "details": {
+        "method": "full-size and zoomed contact-sheet review",
+        "wave": "twelve-frame rooted arm path built around three directly redrawn single-arm keys; six local deformation transitions keep the shoulder connected while the canonical resting arm remains excluded, with no runtime rotation, scaling, cross-fade, duplicate hand, long tube, elbow kink, detached paw, or shoulder gap"
+      }
+    },
+    {
+      "name": "gifPlaybackTimingAndSize",
+      "passed": true,
+      "details": {
+        "idle": {
+          "full": {
+            "encodedFrames": 10,
+            "totalDurationMs": 1680,
+            "expectedDurationMs": 1680,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 10,
+            "totalDurationMs": 1680,
+            "expectedDurationMs": 1680,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "move-left": {
+          "full": {
+            "encodedFrames": 12,
+            "totalDurationMs": 1080,
+            "expectedDurationMs": 1080,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 12,
+            "totalDurationMs": 1080,
+            "expectedDurationMs": 1080,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "move-right": {
+          "full": {
+            "encodedFrames": 12,
+            "totalDurationMs": 1080,
+            "expectedDurationMs": 1080,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 12,
+            "totalDurationMs": 1080,
+            "expectedDurationMs": 1080,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "wave": {
+          "full": {
+            "encodedFrames": 12,
+            "totalDurationMs": 770,
+            "expectedDurationMs": 770,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 12,
+            "totalDurationMs": 770,
+            "expectedDurationMs": 770,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "clicked": {
+          "full": {
+            "encodedFrames": 5,
+            "totalDurationMs": 600,
+            "expectedDurationMs": 600,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 5,
+            "totalDurationMs": 600,
+            "expectedDurationMs": 600,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "drag-ear": {
+          "full": {
+            "encodedFrames": 4,
+            "totalDurationMs": 510,
+            "expectedDurationMs": 510,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 4,
+            "totalDurationMs": 510,
+            "expectedDurationMs": 510,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "toss-up": {
+          "full": {
+            "encodedFrames": 4,
+            "totalDurationMs": 380,
+            "expectedDurationMs": 380,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 4,
+            "totalDurationMs": 380,
+            "expectedDurationMs": 380,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "fall": {
+          "full": {
+            "encodedFrames": 8,
+            "totalDurationMs": 710,
+            "expectedDurationMs": 710,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 8,
+            "totalDurationMs": 710,
+            "expectedDurationMs": 710,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "land": {
+          "full": {
+            "encodedFrames": 6,
+            "totalDurationMs": 570,
+            "expectedDurationMs": 570,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 6,
+            "totalDurationMs": 570,
+            "expectedDurationMs": 570,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "hard-land": {
+          "full": {
+            "encodedFrames": 6,
+            "totalDurationMs": 700,
+            "expectedDurationMs": 700,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 6,
+            "totalDurationMs": 700,
+            "expectedDurationMs": 700,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "wall-bump-left": {
+          "full": {
+            "encodedFrames": 2,
+            "totalDurationMs": 150,
+            "expectedDurationMs": 150,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 2,
+            "totalDurationMs": 150,
+            "expectedDurationMs": 150,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "wall-bump-right": {
+          "full": {
+            "encodedFrames": 2,
+            "totalDurationMs": 150,
+            "expectedDurationMs": 150,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 2,
+            "totalDurationMs": 150,
+            "expectedDurationMs": 150,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "look": {
+          "full": {
+            "encodedFrames": 32,
+            "totalDurationMs": 3840,
+            "expectedDurationMs": 3840,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 32,
+            "totalDurationMs": 3840,
+            "expectedDurationMs": 3840,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "sleep": {
+          "full": {
+            "encodedFrames": 7,
+            "totalDurationMs": 2000,
+            "expectedDurationMs": 2000,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 7,
+            "totalDurationMs": 2000,
+            "expectedDurationMs": 2000,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        },
+        "sleep-lying": {
+          "full": {
+            "encodedFrames": 20,
+            "totalDurationMs": 4150,
+            "expectedDurationMs": 4150,
+            "size": [
+              192,
+              208
+            ],
+            "passed": true
+          },
+          "half": {
+            "encodedFrames": 20,
+            "totalDurationMs": 4150,
+            "expectedDurationMs": 4150,
+            "size": [
+              96,
+              104
+            ],
+            "passed": true
+          }
+        }
+      }
+    }
+  ],
+  "notes": [
+    "drag-ear is suspended from the fixed mouse anchor, so its feet intentionally do not use the ground baseline check.",
+    "throw physics uses toss-up only while vy > 0 and fall while vy <= 0. Both are pose-only loops; the macOS window supplies the actual trajectory.",
+    "fall now contains eight distinct restrained-sway frames, so a multi-second throw does not rapidly repeat a four-frame cycle or spin.",
+    "hard-land contains six unique frames: impact compression, deepest squash, rebound, fur settle and two clean spiral-eye frames with the original pupils/catchlights removed.",
+    "left and right wall collisions each use a two-frame directional compression/rebound response, then resume the airborne animation selected from the current vy.",
+    "sleep-lying uses seven identity-locked, physically supported key poses derived from the canonical mother master; no transparent cross-fades are used.",
+    "sleep-lying frame 0 exactly matches idle frame 0; frames 16-19 are a breathing loop with a non-uniform sleeping ear reflex whose roots follow 68% of the tip displacement, and wake-up reverses frames 14-0.",
+    "idle now uses ten frames: frames 0-1 are open holds, frames 2-4 add three progressively narrower connected iris/lid states, frame 5 is the clean closed-eye key, frames 6-7 reopen through two intermediate states, and frames 8-9 return to the canonical open eyes. No transparent cross-fade or face scaling is used.",
+    "standing sleep frames 3-7 reuse the exact same identity-locked closed-eye regions as idle/05: one warm-brown arc per eye with no open-eye outline, pupil, catchlight or additional black mark.",
+    "idle alternates left/right ear-tip twitches and adds one non-uniform rooted ball-tail wag: outward sweep, quick rebound, smaller second sweep and settle. The tail tip travels at most 2.65 Retina pixels, the root follows 20%, the head/torso/feet remain fixed, and the total subject bounding box varies by at most two pixels.",
+    "move-left and move-right start pixel-identically from idle. Frames 1-3 form a two-key near-idle turn plus side-pose bridge; frames 4-8 are a coordinated five-pose gait; frames 9-11 are independently drawn stopping transitions with distinct leg, weight and turn states. All twelve numbered frames in each direction are byte-distinct. Across every cyclic boundary the muzzle moves by at most 4 px and effective subject height by at most 3 px. The gait keeps one scale-locked three-quarter head/neck/torso/belly design, while five directly redrawn limb states create contact, passing and push-off. Belly-patch area, width and height each vary by at most 5%.",
+    "look contains eight target directions with four ear-flick phases each. While hovering, both complete ears fold backward from the roots, rebound and make a smaller second flick at a non-uniform cadence; the ball tail adds a lighter rooted response. Ear-tip travel reaches approximately 3.0-3.3 Retina pixels, ear-root motion is 42%, and hover tail-tip travel stays near one Retina pixel. Head scale, torso and feet stay fixed.",
+    "wave now uses twelve frames. Three identity-matched directly redrawn short-arm keys are connected by six rooted local-deformation transitions and a mirrored return path. The worst adjacent-frame MAE is reduced by at least 20% versus the former six-frame sequence; the shoulder remains connected, the canonical resting arm is excluded, and exactly one arm remains visible on the waving side."
+  ]
+}

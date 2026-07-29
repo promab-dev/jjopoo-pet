@@ -1,0 +1,2518 @@
+{
+  "schemaVersion": "1.2.0",
+  "pet": {
+    "name": "jjopoo"
+  },
+  "platform": "macOS",
+  "edition": "simple-motion",
+  "canvas": {
+    "width": 192,
+    "height": 208,
+    "pixelFormat": "RGBA"
+  },
+  "recommendedDisplayPoints": {
+    "width": 96,
+    "height": 104
+  },
+  "totalFrames": 146,
+  "atlasCell": {
+    "width": 192,
+    "height": 208
+  },
+  "recommendedStateFlow": {
+    "idleTimeoutMsRange": {
+      "minimum": 20000,
+      "maximum": 45000
+    },
+    "onIdleTimeout": {
+      "action": "sleep-lying",
+      "playEntryThenLoop": {
+        "entry": [
+          0,
+          15
+        ],
+        "loop": [
+          16,
+          19
+        ]
+      }
+    },
+    "onInteractionWhileSleeping": {
+      "action": "sleep-lying",
+      "playReverse": [
+        14,
+        0
+      ],
+      "thenAction": "idle"
+    }
+  },
+  "throwPhysics": {
+    "releaseVelocitySamplingWindowSeconds": 0.12,
+    "gravityPointsPerSecondSquared": -1350,
+    "upwardAnimation": {
+      "condition": "vy > 0",
+      "action": "toss-up"
+    },
+    "downwardAnimation": {
+      "condition": "vy <= 0",
+      "action": "fall"
+    },
+    "sideWallRestitution": 0.66,
+    "hardLandingThresholdPointsPerSecond": 720,
+    "lightLandingAction": "land",
+    "hardLandingAction": "hard-land",
+    "leftWallAction": "wall-bump-left",
+    "rightWallAction": "wall-bump-right"
+  },
+  "actions": {
+    "idle": {
+      "frameCount": 10,
+      "durationsMs": [
+        420,
+        220,
+        80,
+        40,
+        55,
+        65,
+        80,
+        40,
+        220,
+        460
+      ],
+      "loop": true,
+      "framesPath": "frames/idle",
+      "frames1xPath": "frames-1x/idle",
+      "atlas": "atlases/idle.png",
+      "previewGif": "previews/idle.gif",
+      "previewGif1x": "previews/half-size/idle.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 420,
+          "file": "frames/idle/00.png",
+          "file1x": "frames-1x/idle/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 220,
+          "file": "frames/idle/01.png",
+          "file1x": "frames-1x/idle/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 80,
+          "file": "frames/idle/02.png",
+          "file1x": "frames-1x/idle/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 40,
+          "file": "frames/idle/03.png",
+          "file1x": "frames-1x/idle/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 55,
+          "file": "frames/idle/04.png",
+          "file1x": "frames-1x/idle/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 65,
+          "file": "frames/idle/05.png",
+          "file1x": "frames-1x/idle/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 6,
+          "durationMs": 80,
+          "file": "frames/idle/06.png",
+          "file1x": "frames-1x/idle/06.png",
+          "atlasRect": {
+            "x": 1152,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 7,
+          "durationMs": 40,
+          "file": "frames/idle/07.png",
+          "file1x": "frames-1x/idle/07.png",
+          "atlasRect": {
+            "x": 1344,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 8,
+          "durationMs": 220,
+          "file": "frames/idle/08.png",
+          "file1x": "frames-1x/idle/08.png",
+          "atlasRect": {
+            "x": 1536,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 9,
+          "durationMs": 460,
+          "file": "frames/idle/09.png",
+          "file1x": "frames-1x/idle/09.png",
+          "atlasRect": {
+            "x": 1728,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "motion": {
+        "blink": "intact open eyes, three closing levels, one clean closed key, two reopening levels, open hold",
+        "blinkTransitionFrames": {
+          "closing": [
+            2,
+            3,
+            4
+          ],
+          "fullyClosed": [
+            5
+          ],
+          "reopening": [
+            6,
+            7
+          ],
+          "openHold": [
+            0,
+            1,
+            8,
+            9
+          ]
+        },
+        "earFlex": "non-uniform alternating local ear-tip twitch under one pixel",
+        "tailFlex": "non-uniform rooted ball-tail sweep, rebound, smaller second sweep, settle",
+        "maximumTailTipTravelPixels": 2.65,
+        "tailRootFollowFraction": 0.2,
+        "earRootsFixed": true,
+        "headTorsoAndFeetContourFixed": true
+      }
+    },
+    "move-left": {
+      "frameCount": 12,
+      "durationsMs": [
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90
+      ],
+      "loop": true,
+      "framesPath": "frames/move-left",
+      "frames1xPath": "frames-1x/move-left",
+      "atlas": "atlases/move-left.png",
+      "previewGif": "previews/move-left.gif",
+      "previewGif1x": "previews/half-size/move-left.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 90,
+          "file": "frames/move-left/00.png",
+          "file1x": "frames-1x/move-left/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 90,
+          "file": "frames/move-left/01.png",
+          "file1x": "frames-1x/move-left/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 90,
+          "file": "frames/move-left/02.png",
+          "file1x": "frames-1x/move-left/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 90,
+          "file": "frames/move-left/03.png",
+          "file1x": "frames-1x/move-left/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 90,
+          "file": "frames/move-left/04.png",
+          "file1x": "frames-1x/move-left/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 90,
+          "file": "frames/move-left/05.png",
+          "file1x": "frames-1x/move-left/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 6,
+          "durationMs": 90,
+          "file": "frames/move-left/06.png",
+          "file1x": "frames-1x/move-left/06.png",
+          "atlasRect": {
+            "x": 1152,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 7,
+          "durationMs": 90,
+          "file": "frames/move-left/07.png",
+          "file1x": "frames-1x/move-left/07.png",
+          "atlasRect": {
+            "x": 1344,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 8,
+          "durationMs": 90,
+          "file": "frames/move-left/08.png",
+          "file1x": "frames-1x/move-left/08.png",
+          "atlasRect": {
+            "x": 1536,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 9,
+          "durationMs": 90,
+          "file": "frames/move-left/09.png",
+          "file1x": "frames-1x/move-left/09.png",
+          "atlasRect": {
+            "x": 1728,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 10,
+          "durationMs": 90,
+          "file": "frames/move-left/10.png",
+          "file1x": "frames-1x/move-left/10.png",
+          "atlasRect": {
+            "x": 1920,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 11,
+          "durationMs": 90,
+          "file": "frames/move-left/11.png",
+          "file1x": "frames-1x/move-left/11.png",
+          "atlasRect": {
+            "x": 2112,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "motion": {
+        "path": "idle, near-idle turn, mid-turn, side-turn, five coordinated weight-bearing gait steps, three independently drawn stopping transitions",
+        "firstFrameMatchesIdle": true,
+        "entryTransitionFrames": [
+          1,
+          2,
+          3
+        ],
+        "exitTransitionFrames": [
+          9,
+          10,
+          11
+        ],
+        "nearIdleReturnFrame": 11,
+        "allNumberedFramesUnique": true,
+        "exitTransitionReuse": false,
+        "exitPoseSource": "three independently generated stopping leg/weight drawings combined with separately parameterized identity-locked head-neck-torso turns",
+        "gaitLoopRange": {
+          "startFrame": 4,
+          "endFrame": 8
+        },
+        "gaitPoseCount": 5,
+        "source": "five distinct leg redraws selected from the chroma-key generation batch",
+        "backgroundProcessing": "green removed to true RGBA alpha before fitting",
+        "deformation": "one scale-locked head/neck/torso/belly design with directly redrawn limbs, followed by a whole-character ground-pivot weight shift",
+        "headFollow": "head, neck, belly and hips share the baked lean/translation; the head is not independently pinned",
+        "maximumVerticalBobPixels": 2,
+        "maximumWholeCharacterLeanDegrees": 0.35,
+        "maximumHorizontalFollowThroughPixels": 0.45,
+        "bellyPatchLock": {
+          "properties": [
+            "area",
+            "width",
+            "height",
+            "shape",
+            "position relative to torso"
+          ],
+          "maximumRelativeRange": 0.05
+        },
+        "requiredMuzzleOffsetPixels": "-9 to -12",
+        "maximumMuzzleOffsetRangePixels": 2,
+        "maximumAdjacentMuzzleJumpPixels": 4,
+        "maximumAdjacentEffectiveHeightJumpPixels": 3,
+        "maximumTorsoWidthRangePixels": 4,
+        "headHeightScaleFixed": true,
+        "sourceAspectRatioPreserved": true,
+        "sideTurn": "restrained three-quarter body orientation",
+        "runtimeHorizontalTranslationOnly": true
+      }
+    },
+    "move-right": {
+      "frameCount": 12,
+      "durationsMs": [
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90
+      ],
+      "loop": true,
+      "framesPath": "frames/move-right",
+      "frames1xPath": "frames-1x/move-right",
+      "atlas": "atlases/move-right.png",
+      "previewGif": "previews/move-right.gif",
+      "previewGif1x": "previews/half-size/move-right.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 90,
+          "file": "frames/move-right/00.png",
+          "file1x": "frames-1x/move-right/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 90,
+          "file": "frames/move-right/01.png",
+          "file1x": "frames-1x/move-right/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 90,
+          "file": "frames/move-right/02.png",
+          "file1x": "frames-1x/move-right/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 90,
+          "file": "frames/move-right/03.png",
+          "file1x": "frames-1x/move-right/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 90,
+          "file": "frames/move-right/04.png",
+          "file1x": "frames-1x/move-right/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 90,
+          "file": "frames/move-right/05.png",
+          "file1x": "frames-1x/move-right/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 6,
+          "durationMs": 90,
+          "file": "frames/move-right/06.png",
+          "file1x": "frames-1x/move-right/06.png",
+          "atlasRect": {
+            "x": 1152,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 7,
+          "durationMs": 90,
+          "file": "frames/move-right/07.png",
+          "file1x": "frames-1x/move-right/07.png",
+          "atlasRect": {
+            "x": 1344,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 8,
+          "durationMs": 90,
+          "file": "frames/move-right/08.png",
+          "file1x": "frames-1x/move-right/08.png",
+          "atlasRect": {
+            "x": 1536,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 9,
+          "durationMs": 90,
+          "file": "frames/move-right/09.png",
+          "file1x": "frames-1x/move-right/09.png",
+          "atlasRect": {
+            "x": 1728,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 10,
+          "durationMs": 90,
+          "file": "frames/move-right/10.png",
+          "file1x": "frames-1x/move-right/10.png",
+          "atlasRect": {
+            "x": 1920,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 11,
+          "durationMs": 90,
+          "file": "frames/move-right/11.png",
+          "file1x": "frames-1x/move-right/11.png",
+          "atlasRect": {
+            "x": 2112,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "motion": {
+        "path": "idle, near-idle turn, mid-turn, side-turn, five coordinated weight-bearing gait steps, three independently drawn stopping transitions",
+        "firstFrameMatchesIdle": true,
+        "entryTransitionFrames": [
+          1,
+          2,
+          3
+        ],
+        "exitTransitionFrames": [
+          9,
+          10,
+          11
+        ],
+        "nearIdleReturnFrame": 11,
+        "allNumberedFramesUnique": true,
+        "exitTransitionReuse": false,
+        "exitPoseSource": "three independently generated stopping leg/weight drawings combined with separately parameterized identity-locked head-neck-torso turns",
+        "gaitLoopRange": {
+          "startFrame": 4,
+          "endFrame": 8
+        },
+        "gaitPoseCount": 5,
+        "source": "five distinct leg redraws selected from the chroma-key generation batch",
+        "backgroundProcessing": "green removed to true RGBA alpha before fitting",
+        "deformation": "one scale-locked head/neck/torso/belly design with directly redrawn limbs, followed by a whole-character ground-pivot weight shift",
+        "headFollow": "head, neck, belly and hips share the baked lean/translation; the head is not independently pinned",
+        "maximumVerticalBobPixels": 2,
+        "maximumWholeCharacterLeanDegrees": 0.35,
+        "maximumHorizontalFollowThroughPixels": 0.45,
+        "bellyPatchLock": {
+          "properties": [
+            "area",
+            "width",
+            "height",
+            "shape",
+            "position relative to torso"
+          ],
+          "maximumRelativeRange": 0.05
+        },
+        "requiredMuzzleOffsetPixels": "+9 to +12",
+        "maximumMuzzleOffsetRangePixels": 2,
+        "maximumAdjacentMuzzleJumpPixels": 4,
+        "maximumAdjacentEffectiveHeightJumpPixels": 3,
+        "maximumTorsoWidthRangePixels": 4,
+        "headHeightScaleFixed": true,
+        "sourceAspectRatioPreserved": true,
+        "sideTurn": "restrained three-quarter body orientation",
+        "runtimeHorizontalTranslationOnly": true
+      }
+    },
+    "wave": {
+      "frameCount": 12,
+      "durationsMs": [
+        55,
+        60,
+        60,
+        65,
+        65,
+        80,
+        80,
+        65,
+        65,
+        60,
+        60,
+        55
+      ],
+      "loop": false,
+      "framesPath": "frames/wave",
+      "frames1xPath": "frames-1x/wave",
+      "atlas": "atlases/wave.png",
+      "previewGif": "previews/wave.gif",
+      "previewGif1x": "previews/half-size/wave.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 55,
+          "file": "frames/wave/00.png",
+          "file1x": "frames-1x/wave/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 60,
+          "file": "frames/wave/01.png",
+          "file1x": "frames-1x/wave/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 60,
+          "file": "frames/wave/02.png",
+          "file1x": "frames-1x/wave/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 65,
+          "file": "frames/wave/03.png",
+          "file1x": "frames-1x/wave/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 65,
+          "file": "frames/wave/04.png",
+          "file1x": "frames-1x/wave/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 80,
+          "file": "frames/wave/05.png",
+          "file1x": "frames-1x/wave/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 6,
+          "durationMs": 80,
+          "file": "frames/wave/06.png",
+          "file1x": "frames-1x/wave/06.png",
+          "atlasRect": {
+            "x": 1152,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 7,
+          "durationMs": 65,
+          "file": "frames/wave/07.png",
+          "file1x": "frames-1x/wave/07.png",
+          "atlasRect": {
+            "x": 1344,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 8,
+          "durationMs": 65,
+          "file": "frames/wave/08.png",
+          "file1x": "frames-1x/wave/08.png",
+          "atlasRect": {
+            "x": 1536,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 9,
+          "durationMs": 60,
+          "file": "frames/wave/09.png",
+          "file1x": "frames-1x/wave/09.png",
+          "atlasRect": {
+            "x": 1728,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 10,
+          "durationMs": 60,
+          "file": "frames/wave/10.png",
+          "file1x": "frames-1x/wave/10.png",
+          "atlasRect": {
+            "x": 1920,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 11,
+          "durationMs": 55,
+          "file": "frames/wave/11.png",
+          "file1x": "frames-1x/wave/11.png",
+          "atlasRect": {
+            "x": 2112,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "motion": {
+        "path": "idle, two rooted lift transitions, low key, low/high transition, two top wave keys, mirrored return",
+        "directRedrawKeyFrames": [
+          3,
+          5,
+          6,
+          8
+        ],
+        "generatedTransitionFrames": [
+          1,
+          2,
+          4,
+          7,
+          9,
+          10
+        ],
+        "reusedReturnPairs": [
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "shoulderRooted": true,
+        "singleArmOnWavingSide": true,
+        "headFaceTorsoOppositeArmFixed": true,
+        "crossFade": false,
+        "runtimeRotationOrScaling": false
+      }
+    },
+    "clicked": {
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": false,
+      "framesPath": "frames/clicked",
+      "frames1xPath": "frames-1x/clicked",
+      "atlas": "atlases/clicked.png",
+      "previewGif": "previews/clicked.gif",
+      "previewGif1x": "previews/half-size/clicked.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 100,
+          "file": "frames/clicked/00.png",
+          "file1x": "frames-1x/clicked/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 100,
+          "file": "frames/clicked/01.png",
+          "file1x": "frames-1x/clicked/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 100,
+          "file": "frames/clicked/02.png",
+          "file1x": "frames-1x/clicked/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 100,
+          "file": "frames/clicked/03.png",
+          "file1x": "frames-1x/clicked/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 100,
+          "file": "frames/clicked/04.png",
+          "file1x": "frames-1x/clicked/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 100,
+          "file": "frames/clicked/05.png",
+          "file1x": "frames-1x/clicked/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ]
+    },
+    "drag-ear": {
+      "frameCount": 6,
+      "durationsMs": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+      ],
+      "loop": true,
+      "framesPath": "frames/drag-ear",
+      "frames1xPath": "frames-1x/drag-ear",
+      "atlas": "atlases/drag-ear.png",
+      "previewGif": "previews/drag-ear.gif",
+      "previewGif1x": "previews/half-size/drag-ear.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 85,
+          "file": "frames/drag-ear/00.png",
+          "file1x": "frames-1x/drag-ear/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 85,
+          "file": "frames/drag-ear/01.png",
+          "file1x": "frames-1x/drag-ear/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 85,
+          "file": "frames/drag-ear/02.png",
+          "file1x": "frames-1x/drag-ear/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 85,
+          "file": "frames/drag-ear/03.png",
+          "file1x": "frames-1x/drag-ear/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 85,
+          "file": "frames/drag-ear/04.png",
+          "file1x": "frames-1x/drag-ear/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 85,
+          "file": "frames/drag-ear/05.png",
+          "file1x": "frames-1x/drag-ear/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "mouseAnchor": {
+        "x": 112,
+        "y": 8
+      }
+    },
+    "toss-up": {
+      "frameCount": 4,
+      "durationsMs": [
+        95,
+        85,
+        105,
+        95
+      ],
+      "loop": true,
+      "framesPath": "frames/toss-up",
+      "frames1xPath": "frames-1x/toss-up",
+      "atlas": "atlases/toss-up.png",
+      "previewGif": "previews/toss-up.gif",
+      "previewGif1x": "previews/half-size/toss-up.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 95,
+          "file": "frames/toss-up/00.png",
+          "file1x": "frames-1x/toss-up/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 85,
+          "file": "frames/toss-up/01.png",
+          "file1x": "frames-1x/toss-up/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 105,
+          "file": "frames/toss-up/02.png",
+          "file1x": "frames-1x/toss-up/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 95,
+          "file": "frames/toss-up/03.png",
+          "file1x": "frames-1x/toss-up/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "motion": {
+        "physicsCondition": "verticalVelocityPointsPerSecond > 0",
+        "playback": "loop while the pet window is moving upward",
+        "pose": "paws raised, legs tucked, ears and ball tail trailing downward",
+        "maximumSwayDegrees": 0.55,
+        "runtimeWindowTranslationOnly": true
+      }
+    },
+    "fall": {
+      "frameCount": 8,
+      "durationsMs": [
+        95,
+        85,
+        90,
+        80,
+        100,
+        85,
+        95,
+        80
+      ],
+      "loop": true,
+      "framesPath": "frames/fall",
+      "frames1xPath": "frames-1x/fall",
+      "atlas": "atlases/fall.png",
+      "previewGif": "previews/fall.gif",
+      "previewGif1x": "previews/half-size/fall.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 95,
+          "file": "frames/fall/00.png",
+          "file1x": "frames-1x/fall/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 85,
+          "file": "frames/fall/01.png",
+          "file1x": "frames-1x/fall/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 90,
+          "file": "frames/fall/02.png",
+          "file1x": "frames-1x/fall/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 80,
+          "file": "frames/fall/03.png",
+          "file1x": "frames-1x/fall/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 100,
+          "file": "frames/fall/04.png",
+          "file1x": "frames-1x/fall/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 85,
+          "file": "frames/fall/05.png",
+          "file1x": "frames-1x/fall/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 6,
+          "durationMs": 95,
+          "file": "frames/fall/06.png",
+          "file1x": "frames-1x/fall/06.png",
+          "atlasRect": {
+            "x": 1152,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 7,
+          "durationMs": 80,
+          "file": "frames/fall/07.png",
+          "file1x": "frames-1x/fall/07.png",
+          "atlasRect": {
+            "x": 1344,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "motion": {
+        "physicsCondition": "verticalVelocityPointsPerSecond <= 0",
+        "playback": "loop while the pet window is descending",
+        "pose": "paws floating upward, legs opened to brace, ears and tail trailing upward",
+        "maximumSwayDegrees": 0.95,
+        "fullRotation": false,
+        "runtimeWindowTranslationOnly": true
+      }
+    },
+    "land": {
+      "frameCount": 6,
+      "durationsMs": [
+        95,
+        95,
+        95,
+        95,
+        95,
+        95
+      ],
+      "loop": false,
+      "framesPath": "frames/land",
+      "frames1xPath": "frames-1x/land",
+      "atlas": "atlases/land.png",
+      "previewGif": "previews/land.gif",
+      "previewGif1x": "previews/half-size/land.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 95,
+          "file": "frames/land/00.png",
+          "file1x": "frames-1x/land/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 95,
+          "file": "frames/land/01.png",
+          "file1x": "frames-1x/land/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 95,
+          "file": "frames/land/02.png",
+          "file1x": "frames-1x/land/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 95,
+          "file": "frames/land/03.png",
+          "file1x": "frames-1x/land/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 95,
+          "file": "frames/land/04.png",
+          "file1x": "frames-1x/land/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 95,
+          "file": "frames/land/05.png",
+          "file1x": "frames-1x/land/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ]
+    },
+    "hard-land": {
+      "frameCount": 6,
+      "durationsMs": [
+        70,
+        80,
+        95,
+        110,
+        165,
+        180
+      ],
+      "loop": false,
+      "framesPath": "frames/hard-land",
+      "frames1xPath": "frames-1x/hard-land",
+      "atlas": "atlases/hard-land.png",
+      "previewGif": "previews/hard-land.gif",
+      "previewGif1x": "previews/half-size/hard-land.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 70,
+          "file": "frames/hard-land/00.png",
+          "file1x": "frames-1x/hard-land/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 80,
+          "file": "frames/hard-land/01.png",
+          "file1x": "frames-1x/hard-land/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 95,
+          "file": "frames/hard-land/02.png",
+          "file1x": "frames-1x/hard-land/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 110,
+          "file": "frames/hard-land/03.png",
+          "file1x": "frames-1x/hard-land/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 165,
+          "file": "frames/hard-land/04.png",
+          "file1x": "frames-1x/hard-land/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 180,
+          "file": "frames/hard-land/05.png",
+          "file1x": "frames-1x/hard-land/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "motion": {
+        "selection": "impactSpeedPointsPerSecond >= 720",
+        "sequence": [
+          "impact compression",
+          "deepest plush squash",
+          "small rebound",
+          "fur settle and stand",
+          "dizzy spiral eyes phase A",
+          "dizzy spiral eyes phase B"
+        ],
+        "spiralEyeFrames": [
+          4,
+          5
+        ],
+        "residualOpenEyesUnderSpirals": false,
+        "thenAction": "idle or look"
+      }
+    },
+    "wall-bump-left": {
+      "frameCount": 2,
+      "durationsMs": [
+        65,
+        85
+      ],
+      "loop": false,
+      "framesPath": "frames/wall-bump-left",
+      "frames1xPath": "frames-1x/wall-bump-left",
+      "atlas": "atlases/wall-bump-left.png",
+      "previewGif": "previews/wall-bump-left.gif",
+      "previewGif1x": "previews/half-size/wall-bump-left.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 65,
+          "file": "frames/wall-bump-left/00.png",
+          "file1x": "frames-1x/wall-bump-left/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 85,
+          "file": "frames/wall-bump-left/01.png",
+          "file1x": "frames-1x/wall-bump-left/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "motion": {
+        "selection": "left screen-edge collision",
+        "sequence": [
+          "directional plush compression",
+          "small rebound"
+        ],
+        "thenAction": "resume toss-up or fall from current vertical velocity"
+      }
+    },
+    "wall-bump-right": {
+      "frameCount": 2,
+      "durationsMs": [
+        65,
+        85
+      ],
+      "loop": false,
+      "framesPath": "frames/wall-bump-right",
+      "frames1xPath": "frames-1x/wall-bump-right",
+      "atlas": "atlases/wall-bump-right.png",
+      "previewGif": "previews/wall-bump-right.gif",
+      "previewGif1x": "previews/half-size/wall-bump-right.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 65,
+          "file": "frames/wall-bump-right/00.png",
+          "file1x": "frames-1x/wall-bump-right/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 85,
+          "file": "frames/wall-bump-right/01.png",
+          "file1x": "frames-1x/wall-bump-right/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "motion": {
+        "selection": "right screen-edge collision",
+        "sequence": [
+          "directional plush compression",
+          "small rebound"
+        ],
+        "thenAction": "resume toss-up or fall from current vertical velocity"
+      }
+    },
+    "look": {
+      "frameCount": 32,
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "loop": false,
+      "framesPath": "frames/look",
+      "frames1xPath": "frames-1x/look",
+      "atlas": "atlases/look.png",
+      "previewGif": "previews/look.gif",
+      "previewGif1x": "previews/half-size/look.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 120,
+          "file": "frames/look/00.png",
+          "file1x": "frames-1x/look/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 120,
+          "file": "frames/look/01.png",
+          "file1x": "frames-1x/look/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 120,
+          "file": "frames/look/02.png",
+          "file1x": "frames-1x/look/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 120,
+          "file": "frames/look/03.png",
+          "file1x": "frames-1x/look/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 120,
+          "file": "frames/look/04.png",
+          "file1x": "frames-1x/look/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 120,
+          "file": "frames/look/05.png",
+          "file1x": "frames-1x/look/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 6,
+          "durationMs": 120,
+          "file": "frames/look/06.png",
+          "file1x": "frames-1x/look/06.png",
+          "atlasRect": {
+            "x": 1152,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 7,
+          "durationMs": 120,
+          "file": "frames/look/07.png",
+          "file1x": "frames-1x/look/07.png",
+          "atlasRect": {
+            "x": 1344,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 8,
+          "durationMs": 120,
+          "file": "frames/look/08.png",
+          "file1x": "frames-1x/look/08.png",
+          "atlasRect": {
+            "x": 1536,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 9,
+          "durationMs": 120,
+          "file": "frames/look/09.png",
+          "file1x": "frames-1x/look/09.png",
+          "atlasRect": {
+            "x": 1728,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 10,
+          "durationMs": 120,
+          "file": "frames/look/10.png",
+          "file1x": "frames-1x/look/10.png",
+          "atlasRect": {
+            "x": 1920,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 11,
+          "durationMs": 120,
+          "file": "frames/look/11.png",
+          "file1x": "frames-1x/look/11.png",
+          "atlasRect": {
+            "x": 2112,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 12,
+          "durationMs": 120,
+          "file": "frames/look/12.png",
+          "file1x": "frames-1x/look/12.png",
+          "atlasRect": {
+            "x": 2304,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 13,
+          "durationMs": 120,
+          "file": "frames/look/13.png",
+          "file1x": "frames-1x/look/13.png",
+          "atlasRect": {
+            "x": 2496,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 14,
+          "durationMs": 120,
+          "file": "frames/look/14.png",
+          "file1x": "frames-1x/look/14.png",
+          "atlasRect": {
+            "x": 2688,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 15,
+          "durationMs": 120,
+          "file": "frames/look/15.png",
+          "file1x": "frames-1x/look/15.png",
+          "atlasRect": {
+            "x": 2880,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 16,
+          "durationMs": 120,
+          "file": "frames/look/16.png",
+          "file1x": "frames-1x/look/16.png",
+          "atlasRect": {
+            "x": 3072,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 17,
+          "durationMs": 120,
+          "file": "frames/look/17.png",
+          "file1x": "frames-1x/look/17.png",
+          "atlasRect": {
+            "x": 3264,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 18,
+          "durationMs": 120,
+          "file": "frames/look/18.png",
+          "file1x": "frames-1x/look/18.png",
+          "atlasRect": {
+            "x": 3456,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 19,
+          "durationMs": 120,
+          "file": "frames/look/19.png",
+          "file1x": "frames-1x/look/19.png",
+          "atlasRect": {
+            "x": 3648,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 20,
+          "durationMs": 120,
+          "file": "frames/look/20.png",
+          "file1x": "frames-1x/look/20.png",
+          "atlasRect": {
+            "x": 3840,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 21,
+          "durationMs": 120,
+          "file": "frames/look/21.png",
+          "file1x": "frames-1x/look/21.png",
+          "atlasRect": {
+            "x": 4032,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 22,
+          "durationMs": 120,
+          "file": "frames/look/22.png",
+          "file1x": "frames-1x/look/22.png",
+          "atlasRect": {
+            "x": 4224,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 23,
+          "durationMs": 120,
+          "file": "frames/look/23.png",
+          "file1x": "frames-1x/look/23.png",
+          "atlasRect": {
+            "x": 4416,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 24,
+          "durationMs": 120,
+          "file": "frames/look/24.png",
+          "file1x": "frames-1x/look/24.png",
+          "atlasRect": {
+            "x": 4608,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 25,
+          "durationMs": 120,
+          "file": "frames/look/25.png",
+          "file1x": "frames-1x/look/25.png",
+          "atlasRect": {
+            "x": 4800,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 26,
+          "durationMs": 120,
+          "file": "frames/look/26.png",
+          "file1x": "frames-1x/look/26.png",
+          "atlasRect": {
+            "x": 4992,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 27,
+          "durationMs": 120,
+          "file": "frames/look/27.png",
+          "file1x": "frames-1x/look/27.png",
+          "atlasRect": {
+            "x": 5184,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 28,
+          "durationMs": 120,
+          "file": "frames/look/28.png",
+          "file1x": "frames-1x/look/28.png",
+          "atlasRect": {
+            "x": 5376,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 29,
+          "durationMs": 120,
+          "file": "frames/look/29.png",
+          "file1x": "frames-1x/look/29.png",
+          "atlasRect": {
+            "x": 5568,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 30,
+          "durationMs": 120,
+          "file": "frames/look/30.png",
+          "file1x": "frames-1x/look/30.png",
+          "atlasRect": {
+            "x": 5760,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 31,
+          "durationMs": 120,
+          "file": "frames/look/31.png",
+          "file1x": "frames-1x/look/31.png",
+          "atlasRect": {
+            "x": 5952,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "directionAnglesDegrees": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ],
+      "angleConvention": "0° right; counterclockwise in 45° increments",
+      "directionCount": 8,
+      "earPhaseCount": 4,
+      "frameIndexFormula": "directionIndex * 4 + earPhase",
+      "directionFrameGroups": [
+        {
+          "angleDegrees": 0,
+          "startFrame": 0,
+          "endFrame": 3
+        },
+        {
+          "angleDegrees": 45,
+          "startFrame": 4,
+          "endFrame": 7
+        },
+        {
+          "angleDegrees": 90,
+          "startFrame": 8,
+          "endFrame": 11
+        },
+        {
+          "angleDegrees": 135,
+          "startFrame": 12,
+          "endFrame": 15
+        },
+        {
+          "angleDegrees": 180,
+          "startFrame": 16,
+          "endFrame": 19
+        },
+        {
+          "angleDegrees": 225,
+          "startFrame": 20,
+          "endFrame": 23
+        },
+        {
+          "angleDegrees": 270,
+          "startFrame": 24,
+          "endFrame": 27
+        },
+        {
+          "angleDegrees": 315,
+          "startFrame": 28,
+          "endFrame": 31
+        }
+      ],
+      "motion": {
+        "catchlights": "move inside the fixed eyes toward the target",
+        "headFollow": "rigid head turn/shift around the fixed neck pivot",
+        "maximumHeadRollDegrees": 1.4,
+        "maximumHeadTranslationPixels": 1.0,
+        "headScaleFixed": true,
+        "neckFollowPixels": "approximately 0.3-0.5 with feathered falloff",
+        "bodyAndFeetFixedBelowY": 151,
+        "bodyFixExcludesTailBox": [
+          27,
+          159,
+          73,
+          204
+        ],
+        "earPhases": [
+          "neutral",
+          "both ears fold backward; left side leads",
+          "both ears rebound slightly inward",
+          "second backward flick; right side leads"
+        ],
+        "earRootFollowFraction": 0.42,
+        "maximumEarTipTravelPixels": 3.23,
+        "earConnection": "continuous deformation fading into the head",
+        "tailResponse": "lighter rooted sweep/rebound synchronized to the four hover ear phases",
+        "maximumHoverTailTipTravelPixels": 1.02,
+        "faceAndBodyFixedAcrossEarPhases": true,
+        "runtimeCadence": "non-uniform one-shot hover timer"
+      }
+    },
+    "sleep": {
+      "frameCount": 8,
+      "durationsMs": [
+        180,
+        180,
+        180,
+        180,
+        320,
+        320,
+        320,
+        320
+      ],
+      "loop": "special",
+      "framesPath": "frames/sleep",
+      "frames1xPath": "frames-1x/sleep",
+      "atlas": "atlases/sleep.png",
+      "previewGif": "previews/sleep.gif",
+      "previewGif1x": "previews/half-size/sleep.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 180,
+          "file": "frames/sleep/00.png",
+          "file1x": "frames-1x/sleep/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 180,
+          "file": "frames/sleep/01.png",
+          "file1x": "frames-1x/sleep/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 180,
+          "file": "frames/sleep/02.png",
+          "file1x": "frames-1x/sleep/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 180,
+          "file": "frames/sleep/03.png",
+          "file1x": "frames-1x/sleep/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 320,
+          "file": "frames/sleep/04.png",
+          "file1x": "frames-1x/sleep/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 320,
+          "file": "frames/sleep/05.png",
+          "file1x": "frames-1x/sleep/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 6,
+          "durationMs": 320,
+          "file": "frames/sleep/06.png",
+          "file1x": "frames-1x/sleep/06.png",
+          "atlasRect": {
+            "x": 1152,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 7,
+          "durationMs": 320,
+          "file": "frames/sleep/07.png",
+          "file1x": "frames-1x/sleep/07.png",
+          "atlasRect": {
+            "x": 1344,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "loopRange": {
+        "startFrame": 4,
+        "endFrame": 7
+      },
+      "playback": "play 0-7 once, then loop 4-7",
+      "closedEyes": {
+        "source": "same identity-locked clean closed-eye key as idle",
+        "frames": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "oneArcPerEye": true,
+        "residualOpenEyeOutline": false,
+        "pupilAndCatchlightRemoved": true
+      }
+    },
+    "sleep-lying": {
+      "frameCount": 20,
+      "durationsMs": [
+        160,
+        160,
+        170,
+        120,
+        120,
+        110,
+        115,
+        105,
+        115,
+        105,
+        115,
+        105,
+        110,
+        110,
+        110,
+        180,
+        1180,
+        95,
+        145,
+        720
+      ],
+      "loop": "special",
+      "framesPath": "frames/sleep-lying",
+      "frames1xPath": "frames-1x/sleep-lying",
+      "atlas": "atlases/sleep-lying.png",
+      "previewGif": "previews/sleep-lying.gif",
+      "previewGif1x": "previews/half-size/sleep-lying.gif",
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 160,
+          "file": "frames/sleep-lying/00.png",
+          "file1x": "frames-1x/sleep-lying/00.png",
+          "atlasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 1,
+          "durationMs": 160,
+          "file": "frames/sleep-lying/01.png",
+          "file1x": "frames-1x/sleep-lying/01.png",
+          "atlasRect": {
+            "x": 192,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 2,
+          "durationMs": 170,
+          "file": "frames/sleep-lying/02.png",
+          "file1x": "frames-1x/sleep-lying/02.png",
+          "atlasRect": {
+            "x": 384,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 3,
+          "durationMs": 120,
+          "file": "frames/sleep-lying/03.png",
+          "file1x": "frames-1x/sleep-lying/03.png",
+          "atlasRect": {
+            "x": 576,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 4,
+          "durationMs": 120,
+          "file": "frames/sleep-lying/04.png",
+          "file1x": "frames-1x/sleep-lying/04.png",
+          "atlasRect": {
+            "x": 768,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 5,
+          "durationMs": 110,
+          "file": "frames/sleep-lying/05.png",
+          "file1x": "frames-1x/sleep-lying/05.png",
+          "atlasRect": {
+            "x": 960,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 6,
+          "durationMs": 115,
+          "file": "frames/sleep-lying/06.png",
+          "file1x": "frames-1x/sleep-lying/06.png",
+          "atlasRect": {
+            "x": 1152,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 7,
+          "durationMs": 105,
+          "file": "frames/sleep-lying/07.png",
+          "file1x": "frames-1x/sleep-lying/07.png",
+          "atlasRect": {
+            "x": 1344,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 8,
+          "durationMs": 115,
+          "file": "frames/sleep-lying/08.png",
+          "file1x": "frames-1x/sleep-lying/08.png",
+          "atlasRect": {
+            "x": 1536,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 9,
+          "durationMs": 105,
+          "file": "frames/sleep-lying/09.png",
+          "file1x": "frames-1x/sleep-lying/09.png",
+          "atlasRect": {
+            "x": 1728,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 10,
+          "durationMs": 115,
+          "file": "frames/sleep-lying/10.png",
+          "file1x": "frames-1x/sleep-lying/10.png",
+          "atlasRect": {
+            "x": 1920,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 11,
+          "durationMs": 105,
+          "file": "frames/sleep-lying/11.png",
+          "file1x": "frames-1x/sleep-lying/11.png",
+          "atlasRect": {
+            "x": 2112,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 12,
+          "durationMs": 110,
+          "file": "frames/sleep-lying/12.png",
+          "file1x": "frames-1x/sleep-lying/12.png",
+          "atlasRect": {
+            "x": 2304,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 13,
+          "durationMs": 110,
+          "file": "frames/sleep-lying/13.png",
+          "file1x": "frames-1x/sleep-lying/13.png",
+          "atlasRect": {
+            "x": 2496,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 14,
+          "durationMs": 110,
+          "file": "frames/sleep-lying/14.png",
+          "file1x": "frames-1x/sleep-lying/14.png",
+          "atlasRect": {
+            "x": 2688,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 15,
+          "durationMs": 180,
+          "file": "frames/sleep-lying/15.png",
+          "file1x": "frames-1x/sleep-lying/15.png",
+          "atlasRect": {
+            "x": 2880,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 16,
+          "durationMs": 1180,
+          "file": "frames/sleep-lying/16.png",
+          "file1x": "frames-1x/sleep-lying/16.png",
+          "atlasRect": {
+            "x": 3072,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 17,
+          "durationMs": 95,
+          "file": "frames/sleep-lying/17.png",
+          "file1x": "frames-1x/sleep-lying/17.png",
+          "atlasRect": {
+            "x": 3264,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 18,
+          "durationMs": 145,
+          "file": "frames/sleep-lying/18.png",
+          "file1x": "frames-1x/sleep-lying/18.png",
+          "atlasRect": {
+            "x": 3456,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        },
+        {
+          "index": 19,
+          "durationMs": 720,
+          "file": "frames/sleep-lying/19.png",
+          "file1x": "frames-1x/sleep-lying/19.png",
+          "atlasRect": {
+            "x": 3648,
+            "y": 0,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "entryRange": {
+        "startFrame": 0,
+        "endFrame": 15
+      },
+      "loopRange": {
+        "startFrame": 16,
+        "endFrame": 19
+      },
+      "playback": "play 0-19 once, then loop 16-19",
+      "sleepingEarTwitch": {
+        "frames": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "phase": [
+          "quiet hold",
+          "upper ear quick fold; foreground ear begins",
+          "foreground ear delayed fold; upper ear rebounds",
+          "both ears softly settle"
+        ],
+        "timing": "non-uniform",
+        "rootFollowFraction": 0.68,
+        "maximumTipTravelPixels": 3.25,
+        "headAndFaceScaleFixed": true
+      },
+      "wakePlayback": {
+        "mode": "reverse",
+        "startFrame": 14,
+        "endFrame": 0,
+        "thenAction": "idle"
+      },
+      "firstFrameMatchesIdle": true
+    }
+  }
+}
